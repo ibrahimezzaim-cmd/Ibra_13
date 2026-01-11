@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B.R.A_13| Équipe de Développement Logiciel</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Roboto+Mono:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="favicone.png" sizes="100px">
+
+</head>
+<body>
+    <!-- Canvas Background -->
+    <canvas id="techCanvas"></canvas>
+
+    <!-- Header -->
+    <header>
+  <div class="navbar-left">
+    <a href="index.html" class="logo-link">
+        <img src="BRA_13__4_-removebg-preview (1).png" alt="BRA-13 Logo" class="main-logo">
+    </a>
+</div>
+            
+            <div class="lang-switcher">
+                <button class="lang-btn" data-lang="en">EN</button>
+                <button class="lang-btn" data-lang="fr">FR</button>
+                <button class="lang-btn" data-lang="ar">AR</button>
+            </div>
+            
+            <button class="dark-mode-toggle" id="darkModeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav id="mainNav">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#team" class="nav-link">Team</a></li>
+                    <li><a href="#tech" class="nav-link">Techno</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section avec Cube -->
+    <section class="hero" id="home">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="fade-in-up">
+                    <span class="lang-content en active">We Build Clean, Scalable Code</span>
+                    <span class="lang-content fr">Nous Construisons du Code Propre et Évolutif</span>
+                    <span class="lang-content ar">نحن نبني كودًا نظيفًا وقابلًا للتطوير</span>
+                </h1>
+                <p class="fade-in-up">
+                    <span class="lang-content en active">A dedicated team of software engineers crafting robust solutions with cutting-edge technologies and precision engineering.</span>
+                    <span class="lang-content fr">Une équipe dédiée d'ingénieurs logiciels créant des solutions robustes avec des technologies de pointe et une ingénierie de précision.</span>
+                    <span class="lang-content ar">فريق مخصص من مهندسي البرمجيات يصنع حلولًا قوية بأحدث التقنيات والهندسة الدقيقة</span>
+                </p>
+                <div class="cube-controls">
+                    <button class="cube-btn" id="rotateBtn">
+                        <i class="fas fa-play"></i>
+                        <span>Rotation</span>
+                    </button>
+                    <button class="cube-btn" id="pauseBtn">
+                        <i class="fas fa-pause"></i>
+                        <span>Pause</span>
+                    </button>
+                    <button class="cube-btn" id="interactBtn">
+                        <i class="fas fa-hand-pointer"></i>
+                        <span>Interactif</span>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="cube-container">
+                <div class="cube" id="cube">
+                    <div class="cube-face cube-face-front">
+                        <i class="fas fa-code cube-icon"></i>
+                        <span class="cube-text">Code Propre</span>
+                    </div>
+                    <div class="cube-face cube-face-back">
+                        <i class="fas fa-cogs cube-icon"></i>
+                        <span class="cube-text">Ingénierie</span>
+                    </div>
+                    <div class="cube-face cube-face-right">
+                        <i class="fas fa-rocket cube-icon"></i>
+                        <span class="cube-text">Performance</span>
+                    </div>
+                    <div class="cube-face cube-face-left">
+                        <i class="fas fa-shield-alt cube-icon"></i>
+                        <span class="cube-text">Sécurité</span>
+                    </div>
+                    <div class="cube-face cube-face-top">
+                        <i class="fas fa-expand-arrows-alt cube-icon"></i>
+                        <span class="cube-text">Scalabilité</span>
+                    </div>
+                    <div class="cube-face cube-face-bottom">
+                        <i class="fas fa-lightbulb cube-icon"></i>
+                        <span class="cube-text">Innovation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title fade-in-up">
+                <span class="lang-content en active">About the Team</span>
+                <span class="lang-content fr">À Propos de l'Équipe</span>
+                <span class="lang-content ar">عن الفريق</span>
+            </h2>
+            <div class="about-content">
+                <div class="fade-in-up">
+                    <p>
+                        <span class="lang-content en active">We are a team of passionate software engineers with a shared vision for creating elegant, efficient, and maintainable code. Our engineering mindset focuses on solving complex problems through clean architecture and systematic thinking.</span>
+                        <span class="lang-content fr">Nous sommes une équipe d'ingénieurs logiciels passionnés avec une vision commune pour créer du code élégant, efficace et maintenable. Notre état d'esprit d'ingénierie se concentre sur la résolution de problèmes complexes grâce à une architecture propre et une pensée systématique.</span>
+                        <span class="lang-content ar">نحن فريق من مهندسي البرمجيات المتحمسين برؤية مشتركة لإنشاء كود أنيق وفعال وقابل للصيانة. يركز عقلية الهندسة لدينا على حل المشكلات المعقدة من خلال بنية نظيفة والتفكير المنهجي.</span>
+                    </p>
+                    <br>
+                    <p>
+                        <span class="lang-content en active">With expertise spanning across multiple domains and technologies, we deliver solutions that are not only functional but also scalable, secure, and performance-optimized for the long term.</span>
+                        <span class="lang-content fr">Avec une expertise couvrant plusieurs domaines et technologies, nous livrons des solutions qui sont non seulement fonctionnelles mais aussi évolutives, sécurisées et optimisées pour les performances à long terme.</span>
+                        <span class="lang-content ar">مع خبرة تمتد عبر مجالات وتقنيات متعددة، نقدم حلولًا ليست وظيفية فحسب، بل أيضًا قابلة للتطوير وآمنة ومحسنة للأداء على المدى الطويل.</span>
+                    </p>
+                </div>
+                <div class="code-block fade-in-up">
+                    <div class="code-line"><span class="code-line-number">1</span>// Engineering excellence through clean code</div>
+                    <div class="code-line"><span class="code-line-number">2</span>class SoftwareTeam {</div>
+                    <div class="code-line"><span class="code-line-number">3</span>  constructor() {</div>
+                    <div class="code-line"><span class="code-line-number">4</span>    this.principles = ['Clean Code', 'SOLID', 'DRY', 'KISS'];</div>
+                    <div class="code-line"><span class="code-line-number">5</span>    this.focus = 'Problem Solving';</div>
+                    <div class="code-line"><span class="code-line-number">6</span>  }</div>
+                    <div class="code-line"><span class="code-line-number">7</span>  </div>
+                    <div class="code-line"><span class="code-line-number">8</span>  buildSolution(requirements) {</div>
+                    <div class="code-line"><span class="code-line-number">9</span>    return this.analyze(requirements)</div>
+                    <div class="code-line"><span class="code-line-number">10</span>           .architect()</div>
+                    <div class="code-line"><span class="code-line-number">11</span>           .implement()</div>
+                    <div class="code-line"><span class="code-line-number">12</span>           .deliver();</div>
+                    <div class="code-line"><span class="code-line-number">13</span>  }</div>
+                    <div class="code-line"><span class="code-line-number">14</span>}</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Signature -->
+    <div class="team-curve-section">
+        <svg class="team-curve-svg" viewBox="0 0 1200 300">
+            <path d="M 0,150 Q 300,50 600,150 T 1200,150" stroke="currentColor"/>
+        </svg>
+        <div class="names-curve-container">
+            <div class="team-name-item">Ibrahim</div>
+            <div class="team-name-item">Samir</div>
+            <div class="team-name-item">Youssef</div>
+            <div class="team-name-item">Ahmed</div>
+            <div class="team-name-item">Mouhamed</div>
+        </div>
+    </div>
+
+    <!-- Services Section -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title fade-in-up">
+                <span class="lang-content en active">Our Services</span>
+                <span class="lang-content fr">Nos Services</span>
+                <span class="lang-content ar">خدماتنا</span>
+            </h2>
+            <div class="services-grid">
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>
+                        <span class="lang-content en active">Web Development</span>
+                        <span class="lang-content fr">Développement Web</span>
+                        <span class="lang-content ar">تطوير الويب</span>
+                    </h3>
+                    <p>
+                        <span class="lang-content en active">High-performance, responsive websites and web applications built with modern frameworks and best practices.</span>
+                        <span class="lang-content fr">Sites web et applications web réactives et hautes performances construits avec des frameworks modernes et les meilleures pratiques.</span>
+                        <span class="lang-content ar">مواقع وتطبيقات ويب سريعة الاستجابة وعالية الأداء مبنية بإطارات عمل حديثة وأفضل الممارسات.</span>
+                    </p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>
+                        <span class="lang-content en active">Mobile Applications</span>
+                        <span class="lang-content fr">Applications Mobiles</span>
+                        <span class="lang-content ar">تطبيقات الجوال</span>
+                    </h3>
+                    <p>
+                        <span class="lang-content en active">Cross-platform mobile apps for iOS and Android with native performance and intuitive user interfaces.</span>
+                        <span class="lang-content fr">Applications mobiles multiplateformes pour iOS et Android avec des performances natives et des interfaces utilisateur intuitives.</span>
+                        <span class="lang-content ar">تطبيقات جوال متعددة المنصات لنظامي iOS وAndroid بأداء أصلي وواجهات مستخدم بديهية.</span>
+                    </p>
+                </div>
+                <div class="service-card fade-in-up">
+                    <div class="service-icon"><i class="fas fa-server"></i></div>
+                    <h3>
+                        <span class="lang-content en active">Backend & APIs</span>
+                        <span class="lang-content fr">Backend & APIs</span>
+                        <span class="lang-content ar">الخلفية وواجهات البرمجة</span>
+                    </h3>
+                    <p>
+                        <span class="lang-content en active">Robust server-side architectures, microservices, and RESTful/GraphQL APIs designed for scalability.</span>
+                        <span class="lang-content fr">Architectures côté serveur robustes, microservices et APIs RESTful/GraphQL conçues pour l'évolutivité.</span>
+                        <span class="lang-content ar">بنى جانبية للخادم قوية ووحدات خدمية مصغرة وواجهات برمجة تطبيقات RESTful/GraphQL مصممة للتطوير.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Tech Stack Section -->
+    <section id="tech">
+        <div class="container">
+            <h2 class="section-title fade-in-up">
+                <span class="lang-content en active">Our Tech Stack</span>
+                <span class="lang-content fr">Nos Technologies</span>
+                <span class="lang-content ar">تقنياتنا</span>
+            </h2>
+            <div class="tech-stack">
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-html5"></i></div>
+                    <span>HTML5</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-css3-alt"></i></div>
+                    <span>CSS3</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-js"></i></div>
+                    <span>JavaScript</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-react"></i></div>
+                    <span>React</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-node-js"></i></div>
+                    <span>Node.js</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-python"></i></div>
+                    <span>Python</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-git-alt"></i></div>
+                    <span>Git</span>
+                </div>
+                <div class="tech-item">
+                    <div class="tech-icon"><i class="fab fa-docker"></i></div>
+                    <span>Docker</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title fade-in-up">
+                <span class="lang-content en active">Get In Touch</span>
+                <span class="lang-content fr">Contactez-nous</span>
+                <span class="lang-content ar">تواصل معنا</span>
+            </h2>
+            <div class="contact-content">
+                <div class="contact-info fade-in-up">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>lkh-developers@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-whatsapp"></i></div>
+                        <div>
+                            <h3>WhatsApp / Telegram</h3>
+                            <p>+212 605019591</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-globe"></i></div>
+                        <div>
+                            <h3>
+                                <span class="lang-content en active">Location</span>
+                                <span class="lang-content fr">Localisation</span>
+                                <span class="lang-content ar">الموقع</span>
+                            </h3>
+                            <p>
+                                <span class="lang-content en active">Remote - Global Team</span>
+                                <span class="lang-content fr">À distance - Équipe Mondiale</span>
+                                <span class="lang-content ar">عن بُعد - فريق عالمي</span>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-share-alt"></i></div>
+                        <div>
+                            <h3>
+                                <span class="lang-content en active">Connect With Us</span>
+                                <span class="lang-content fr">Connectez-vous avec nous</span>
+                                <span class="lang-content ar">تواصل معنا</span>
+                            </h3>
+                            <div class="social-links">
+                                <a href="https://github.com/developers13-sudo" target="_blank" class="social-link">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="https://www.instagram.com/developers_13/" target="_blank" class="social-link">
+                                    <i class="fab fa-instagram"></i>
+                                </a>
+                               <a href="https://wa.me/212605019591" target="_blank" class="social-link">
+  <i class="fab fa-whatsapp"></i>
+</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form fade-in-up">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">
+                                <span class="lang-content en active">Your Name</span>
+                                <span class="lang-content fr">Votre Nom</span>
+                                <span class="lang-content ar">اسمك</span>
+                            </label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">
+                                <span class="lang-content en active">Email Address</span>
+                                <span class="lang-content fr">Adresse Email</span>
+                                <span class="lang-content ar">عنوان البريد الإلكتروني</span>
+                            </label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">
+                                <span class="lang-content en active">Your Message</span>
+                                <span class="lang-content fr">Votre Message</span>
+                                <span class="lang-content ar">رسالتك</span>
+                            </label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="cube-btn" style="width: 100%; justify-content: center;">
+                            <i class="fas fa-paper-plane"></i>
+                            <span class="lang-content en active">Send Message</span>
+                            <span class="lang-content fr">Envoyer le Message</span>
+                            <span class="lang-content ar">إرسال الرسالة</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="logo" style="font-size: 2.5rem; margin-bottom: 20px;">Ibra-13</div>
+            <p>
+                <span class="lang-content en active">Software Development Excellence</span>
+                <span class="lang-content fr">Excellence en Développement Logiciel</span>
+                <span class="lang-content ar">التميز في تطوير البرمجيات</span>
+            </p>
+            <div class="copyright">
+                <span class="lang-content en active">&copy; 2025 IBRA-13 Development Team. All rights reserved.</span>
+                <span class="lang-content fr">&copy; 2025 lkh-13 Development Team. Tous droits réservés.</span>
+                <span class="lang-content ar">&copy; 2025 lkh-13 Development Team. جميع الحقوق محفوظة.</span>
+            </div>
+        </div>
+    </footer>
+    
+    </body>
+</html><script src="script.js"></script>
